@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Minimalist Shoe Cabinet \u2014 3 Flip Drawers (White)",
+    "brand": "Acme",
+    "category": "Home",
+    "badge": "Editor\u2019s Pick",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://amzn.to/463jnjU",
+    "price": "$129.99",
+    "rating": 4.6,
+    "tags": [
+      "entryway",
+      "slim",
+      "hidden",
+      "wood"
+    ]
+  },
+  {
+    "title": "LED Desk Lamp with USB",
+    "brand": "BrightCo",
+    "category": "Office",
+    "image": "https://images.unsplash.com/photo-1518976024611-28bf4b37a07d?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://amzn.to/xyz",
+    "price": "$24.99",
+    "rating": 4.4,
+    "tags": [
+      "lighting",
+      "budget",
+      "USB"
+    ]
+  },
+  {
+    "title": "Soft Knit Hoodie",
+    "brand": "ComfyLab",
+    "category": "Fashion",
+    "badge": "Trending",
+    "image": "https://images.unsplash.com/photo-1620799139504-5ab2c8c5b542?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://amzn.to/abc",
+    "price": "$39.99",
+    "rating": 4.7,
+    "tags": [
+      "cozy",
+      "unisex",
+      "fall"
+    ]
+  },
+  {
+    "title": "Wireless Earbuds w/ ANC",
+    "brand": "SoundMax",
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://amzn.to/def",
+    "price": "$69.00",
+    "rating": 4.2,
+    "tags": [
+      "audio",
+      "anc",
+      "gym"
+    ]
+  }
+]
